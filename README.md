@@ -8,7 +8,7 @@ Everything you need to write about Termcard or show it: logos, screenshots, a vi
 Questions, interviews or anything missing: **[hello@termcard.dev](mailto:hello@termcard.dev)**.
 
 **Termcard** turns a business card into one command: `npx yourname`. The card opens in any terminal, saves to
-contacts with a QR code, speaks [31 languages](https://termcard.dev/docs/configuration#languages), and AI assistants can read it over
+contacts with a QR code, speaks [32 languages](https://termcard.dev/docs/configuration#languages), and AI assistants can read it over
 [MCP](https://termcard.dev/mcp). [Open source](https://github.com/aepasahan/termcard) ([MIT](https://github.com/aepasahan/termcard/blob/main/LICENSE)), made in Istanbul by
 [Ahmet Erkan Paşahan](https://github.com/aepasahan). → [termcard.dev](https://termcard.dev) · try it: `npx termcard demo`
 
