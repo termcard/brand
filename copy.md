@@ -31,7 +31,7 @@ without an npm account. Termcard is made in Istanbul by [Ahmet Erkan Paşahan](h
 - **License:** [MIT](https://github.com/aepasahan/termcard/blob/main/LICENSE), zero runtime dependencies · [source](https://github.com/aepasahan/termcard) · [npm](https://www.npmjs.com/package/termcard)
 - **Pricing:** free; [Termcard Pro](https://termcard.dev/pricing) $5 a month or $48 a year (hosted cards); Team plan on the waitlist
 - **Privacy:** cards track no one ([privacy notice](https://termcard.dev/privacy)); `npx termcard remove` takes a card off npm
-- **Launch:** [Product Hunt](https://www.producthunt.com/products/termcard), 19 December 2026
+- **Launch:** [Product Hunt](https://www.producthunt.com/products/termcard), 23 December 2026
 - **Maker:** [Ahmet Erkan Paşahan](https://github.com/aepasahan), Istanbul, Türkiye · [aepasahan.dev](https://aepasahan.dev) · [X](https://x.com/aepasahan_dev) · [LinkedIn](https://www.linkedin.com/in/aepasahan)
 - **Contact:** [hello@termcard.dev](mailto:hello@termcard.dev) · [X @termcard_dev](https://x.com/termcard_dev) · [LinkedIn](https://www.linkedin.com/company/termcard)
 
